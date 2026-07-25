@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learn Harness Engineering</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("he-lab-theme-v1");
+          if (t === "dark" || t === "light") {
+            document.documentElement.setAttribute("data-theme", t);
+          } else {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="rail" id="rail">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true" title="load path"></div>
+          <div>
+            <div class="brand-name">Harness Lab</div>
+            <div class="brand-sub">RIG · 本地学习站</div>
+          </div>
+        </div>
+
+        <nav class="nav" id="main-nav">
+          <button type="button" data-view="course" class="nav-item is-active">交互课程</button>
+          <button type="button" data-view="home" class="nav-item">概览</button>
+          <button type="button" data-view="path" class="nav-item">资料精读</button>
+          <button type="button" data-view="map" class="nav-item">概念地图</button>
+          <button type="button" data-view="library" class="nav-item">资料库</button>
+          <button type="button" data-view="terms" class="nav-item">术语</button>
+          <button type="button" data-view="experiments" class="nav-item">实验</button>
+          <button type="button" data-view="progress" class="nav-item">我的进度</button>
+        </nav>
+
+        <div class="rail-foot">
+          <div class="progress-mini">
+            <div class="progress-mini-label">
+              <span>课程进度</span>
+              <span id="path-progress-text">0%</span>
+            </div>
+            <div class="bar"><i id="path-progress-bar"></i></div>
+          </div>
+          <p class="hint">主路径：交互课程 · <kbd>t</kbd> 主题 · <kbd>j</kbd>/<kbd>k</kbd> 翻课</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="top">
+          <button type="button" class="menu-btn" id="menu-btn" aria-label="菜单">☰</button>
+          <div class="crumb" id="crumb">交互课程</div>
+          <div class="top-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换主题">
+              <span class="icon" id="theme-icon">☀</span>
+              <span class="label" id="theme-label">浅色</span>
+            </button>
+            <input
+              type="search"
+              id="global-search"
+              placeholder="搜索资料 / 术语…"
+              autocomplete="off"
+            />
+          </div>
+        </header>
+        <div class="stage" id="stage"></div>
+      </main>
+    </div>
+
+    <script src="assets/content.js"></script>
+    <script src="assets/curriculum.js"></script>
+    <script src="assets/md.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
