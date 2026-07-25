@@ -95,6 +95,12 @@ Weng 文中的演进（越往下越「元」）：
 | **Ralph Loop** | 最小外环：while + 文件系统状态 + 每轮一项（S13） |
 | **RSI** | Recursive Self-Improvement：改进产生智能的机器本身 |
 | **可编辑表面** | 允许自我修改的 harness 边界；其外需权限与安全层 |
+| **Loop Engineering** | 设计 agent 的迭代节奏与完成判定（vs Harness Engineering 设计环境与约束） |
+| **Stacking Loops** | 多层循环叠加：Agent Loop → Verification Loop → Event-Driven Loop → Hill-Climbing Loop |
+| **Managed Agents** | Brain（推理）与 Hands（工具/环境）解耦的架构模式 |
+| **Harness 成熟度** | Solo → Team → Org 三级：个人规则 → 共享 CI/评审 → 标准化治理 |
+| **Harnessability** | 代码库「可套马具」的程度：强类型、清晰模块、好测试 → 更易建 harness |
+| **反模式** | 常见 harness 错误：单体腐烂规则文件、prompt 替代确定性工具、过早宣称完成 |
 
 ## 资料挂载点
 
@@ -116,6 +122,8 @@ Weng 文中的演进（越往下越「元」）：
 | S14 | [pi-book 运行时](https://zhanghandong.github.io/pi-book/) | L2 Inner Runtime |
 | S15 | [Grok Build 源码书](https://zhanghandong.github.io/grok-build/) | L2 生产级解剖 |
 | S16 | [grok-build-wiki](https://linearuncle.github.io/grok-build-wiki/#/) | L2 易读 Wiki |
+| S17 | [Loop Engineering vs Harness + Stacking Loops](sources/S17-loop-engineering-vs-harness.md) | L2 Loop 专题补充 |
+| S18 | [Managed Agents + 企业 Harness](sources/S18-managed-agents-enterprise.md) | L1–L2 企业落地 |
 
 摘要见 [`sources/`](sources/)。
 
@@ -129,7 +137,9 @@ Weng 文中的演进（越往下越「元」）：
 - **Agent loop vs Harness loop**（S13）；Ralph 外环；Ronacher：外环放大烂品味与理解外包风险。  
 - **约束 · 验证 · 纠正**（S07）；地图/机械化/熵（S06）；书单入口（S05）。  
 - **Runtime ≠ 调用库**（S14）：无状态 agentLoop、洋葱分层、可不内建 sub-agent。  
-- **生产级 coding agent 一生**（S15/S16）：loop → 工具 → 沙箱 → TUI → MCP；Wiki 易读，书带 file:line。
+- **生产级 coding agent 一生**（S15/S16）：loop → 工具 → 沙箱 → TUI → MCP；Wiki 易读，书带 file:line。  
+- **Harness vs Loop 分工**（S17）：Harness = 环境与约束；Loop = 迭代节奏与完成判定；Stacking Loops 四层模型。  
+- **Managed Agents 解耦**（S18）：Brain/Hands/Interface 三层；企业成熟度 Solo→Team→Org；结构进结构出。
 
 ## 待展开的 concept 笔记
 
@@ -140,6 +150,7 @@ Weng 文中的演进（越往下越「元」）：
 - [ ] `concepts/05-context-budget.md` — 上下文预算与 compact  
 - [ ] `concepts/06-verification-vs-self-endorsement.md` — 验证与角色分离  
 - [ ] `concepts/07-self-improving-harness.md` — 自我改进阶梯与风险  
+- [x] `concepts/10-anti-patterns.md` — Harness 反模式清单（初版完成）
 
 ## 开放问题
 

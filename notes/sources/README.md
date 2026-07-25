@@ -20,6 +20,8 @@
 | S14 | [S14-pi-book.md](S14-pi-book.md) | 运行时设计书 | L2 内层 |
 | S15 | [S15-grok-build-book.md](S15-grok-build-book.md) | Grok Build 源码书 | L2 全栈 |
 | S16 | [S16-grok-build-wiki.md](S16-grok-build-wiki.md) | Grok Wiki | L2 易读入口 |
+| S17 | [S17-loop-engineering-vs-harness.md](S17-loop-engineering-vs-harness.md) | Loop 专题补充 | L2 Loop |
+| S18 | [S18-managed-agents-enterprise.md](S18-managed-agents-enterprise.md) | 企业落地 | L1–L2 |
 
 ## 建议阅读顺序（核心一手）
 

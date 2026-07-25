@@ -48,10 +48,13 @@ S09 → S08 → S11 → S04 → S10 → S12 → S13
 | 模块 | 状态 | 笔记 / 实验 |
 | --- | --- | --- |
 | 概念地图与术语 | 进行中 | [notes/00-map.md](notes/00-map.md) |
-| 资料索引（S01–S13） | 进行中 | [notes/sources/](notes/sources/) |
+| 资料索引（S01–S18） | 进行中 | [notes/sources/](notes/sources/) |
 | 五层防御 / 最小 harness | 待开始 | `notes/concepts/` · `experiments/01-*` |
 | Claude Code 运行时结构 | 待开始 | `notes/concepts/` |
 | Harness 自我改进（RSI） | 待开始 | `notes/concepts/` |
+| Harness 反模式清单 | 初版完成 | [notes/concepts/10-anti-patterns.md](notes/concepts/10-anti-patterns.md) |
+| Loop Engineering 专题 | 初版完成 | [notes/sources/S17-loop-engineering-vs-harness.md](notes/sources/S17-loop-engineering-vs-harness.md) |
+| 企业 Harness 落地 | 初版完成 | [notes/sources/S18-managed-agents-enterprise.md](notes/sources/S18-managed-agents-enterprise.md) |
 
 ## 主要资料
 
