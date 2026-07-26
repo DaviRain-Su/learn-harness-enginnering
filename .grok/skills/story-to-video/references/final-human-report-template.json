@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "status": "pending",
+  "approval_kind": "user_attestation",
+  "trust_model": "local_unsigned",
+  "final_video": {
+    "path": "final/video.mp4",
+    "sha256": null
+  },
+  "audio_mix": {
+    "path": "audio/mix/final.wav",
+    "sha256": null
+  },
+  "style_profile": {
+    "path": "style-profile.json",
+    "version": 1,
+    "sha256": null
+  },
+  "reference_pack": {
+    "path": "reference-pack/manifest.json",
+    "version": 1,
+    "sha256": null
+  },
+  "approved_voice": {
+    "provider": null,
+    "voice": null,
+    "sample": {
+      "path": "audio/voice-samples/sample-01.wav",
+      "sha256": null
+    }
+  },
+  "shots": [],
+  "checks": {
+    "visual_medium_consistency": "pending",
+    "character_identity_consistency": "pending",
+    "scene_geometry_consistency": "pending",
+    "prop_ownership_continuity": "pending",
+    "action_and_screen_direction": "pending",
+    "voice_timbre_matches_sample": "pending",
+    "speech_intelligibility_and_pronunciation": "pending",
+    "music_sfx_balance": "pending",
+    "subtitle_sync": "pending"
+  },
+  "approved_by": null,
+  "approved_at": null
+}

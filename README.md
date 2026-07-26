@@ -31,8 +31,21 @@
 │   ├── concepts/          # 原理笔记（按主题）
 │   ├── sources/           # 资料摘要与索引
 │   └── journal/           # 按日期的学习日志
-└── experiments/           # 动手小实验
+├── site/                  # 本地学习站（Harness Lab）
+│   ├── index.html         # 主站
+│   └── pi/                # 学 Pi 仓库：逐步导览 + 第一课 loop
+├── experiments/           # 动手小实验
+└── ...
 ```
+
+### 本地学习站
+
+```bash
+cd site && python3 -m http.server 8765
+```
+
+- 主站：http://127.0.0.1:8765/
+- **学 Pi 仓库**：http://127.0.0.1:8765/pi/（对照源码 `/Users/davirian/orca/pi`）
 
 ## 建议学习路径
 
@@ -55,6 +68,8 @@ S09 → S08 → S11 → S04 → S10 → S12 → S13
 | Harness 反模式清单 | 初版完成 | [notes/concepts/10-anti-patterns.md](notes/concepts/10-anti-patterns.md) |
 | Loop Engineering 专题 | 初版完成 | [notes/sources/S17-loop-engineering-vs-harness.md](notes/sources/S17-loop-engineering-vs-harness.md) |
 | 企业 Harness 落地 | 初版完成 | [notes/sources/S18-managed-agents-enterprise.md](notes/sources/S18-managed-agents-enterprise.md) |
+| Story-to-video Skill v2 | 44 项 Harness 回归通过；已接入 `/imagine-video`，待真实三镜 Pilot | [Skill](.grok/skills/story-to-video/SKILL.md) · [复盘](notes/journal/2026-07-25-story-to-video-skill-retro.md) |
+| 学 Pi 仓库（交互导览） | 已接入主站 | [site/pi/](site/pi/) · [S14](notes/sources/S14-pi-book.md) |
 
 ## 主要资料
 

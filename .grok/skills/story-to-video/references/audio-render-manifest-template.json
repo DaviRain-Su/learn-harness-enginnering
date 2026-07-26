@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "mixer": "mix_audio.py",
+  "project_slug": "example-story",
+  "timeline_duration_seconds": 4.5,
+  "mix_target": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.5,
+    "av_duration_tolerance_seconds": 0.1
+  },
+  "cues": [
+    {
+      "cue_id": "voice-001",
+      "type": "narration",
+      "version": 1,
+      "path": "audio/voice/voice-001.wav",
+      "sha256": null,
+      "timeline_start_seconds": 0.4,
+      "timeline_end_seconds": 3.2,
+      "gain_db": 0.0
+    }
+  ],
+  "filter_graph": null,
+  "output": {
+    "path": "audio/mix/final.wav",
+    "sha256": null,
+    "pcm_sha256": null
+  },
+  "created_at": null
+}

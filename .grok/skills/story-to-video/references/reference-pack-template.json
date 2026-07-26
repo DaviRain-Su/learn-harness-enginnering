@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "style_profile_id": "style-example-v1",
+  "approval_status": "pending",
+  "priority_order": [
+    "style",
+    "identity",
+    "scene_root",
+    "wardrobe",
+    "hero_prop",
+    "prop"
+  ],
+  "items": [
+    {
+      "id": "ref-style-master",
+      "type": "style",
+      "version": 1,
+      "path": "reference-pack/style/master-style-frame.jpg",
+      "sha256": null,
+      "source": {
+        "kind": "generated",
+        "uri": null
+      },
+      "license": {
+        "type": "unknown",
+        "usage_scope": [
+          "internal_review"
+        ],
+        "restrictions": []
+      },
+      "approval": {
+        "status": "pending",
+        "approved_by": null,
+        "approved_at": null
+      },
+      "required_for": [
+        "all_shots"
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "ref-character-01",
+      "type": "identity",
+      "character_id": "character-01",
+      "version": 1,
+      "path": "reference-pack/characters/character-01/identity.jpg",
+      "sha256": null,
+      "source": {
+        "kind": "generated",
+        "uri": null
+      },
+      "license": {
+        "type": "unknown",
+        "usage_scope": [
+          "internal_review"
+        ],
+        "restrictions": []
+      },
+      "approval": {
+        "status": "pending",
+        "approved_by": null,
+        "approved_at": null
+      },
+      "required_for": [
+        "shot-001"
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "ref-location-01",
+      "type": "scene_root",
+      "location_id": "location-01",
+      "version": 1,
+      "path": "reference-pack/locations/location-01/scene-root.jpg",
+      "sha256": null,
+      "source": {
+        "kind": "generated",
+        "uri": null
+      },
+      "license": {
+        "type": "unknown",
+        "usage_scope": [
+          "internal_review"
+        ],
+        "restrictions": []
+      },
+      "approval": {
+        "status": "pending",
+        "approved_by": null,
+        "approved_at": null
+      },
+      "required_for": [
+        "shot-001"
+      ],
+      "locked_elements": [],
+      "supersedes": null
+    }
+  ]
+}

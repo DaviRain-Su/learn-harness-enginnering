@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "artifact_kind": "tail_conditioned_imagine_video_source",
+  "status": "pending",
+  "shot_id": "shot-002",
+  "production_plan_fingerprint": null,
+  "workflow_command": "/imagine-video",
+  "request": {
+    "request_fingerprint": null,
+    "input_tail_frame": {
+      "path": "chains/chain-001/tail-shot-001.png",
+      "sha256": null
+    },
+    "reference_inputs": [],
+    "prompt": null,
+    "aspect_ratio": "16:9"
+  },
+  "tool_result": {
+    "provider_job_id": null,
+    "provider_receipt_available": false,
+    "output_first_frame": {
+      "path": "frames/shot-002.jpg",
+      "sha256": null
+    }
+  },
+  "created_at": null
+}

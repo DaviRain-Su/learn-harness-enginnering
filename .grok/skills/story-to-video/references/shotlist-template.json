@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0",
+  "project": {
+    "slug": "example-story",
+    "title": "示例故事",
+    "source_scope": "一个可独立表达的场景或短片主线",
+    "target_timeline_duration_seconds": 4.5,
+    "aspect_ratio": "16:9",
+    "resolution": {
+      "name": "480p",
+      "width": 854,
+      "height": 480
+    },
+    "frame_rate": 24,
+    "timebase": "1/24",
+    "language": "zh-CN",
+    "final_requires_audio": true,
+    "style_profile_path": "style-profile.json",
+    "reference_pack_path": "reference-pack/manifest.json",
+    "audio_brief_path": "audio/audio-brief.json"
+  },
+  "gates": {
+    "audio": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "audio/audio-brief.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "style": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "style-profile.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "reference_pack": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "reference-pack/manifest.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "storyboard": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "qa/storyboard-approval.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "capability": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "qa/video-api-preflight.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "pilot": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "qa/pilot-report.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "batch": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "qa/batch-approval.json",
+        "version": 1,
+        "sha256": null
+      }
+    },
+    "final": {
+      "status": "pending",
+      "approval_id": null,
+      "artifact": {
+        "path": "final/video.mp4",
+        "version": 1,
+        "sha256": null
+      }
+    }
+  },
+  "approval_history": [],
+  "video_api": {
+    "workflow_command": "/imagine-video",
+    "observed_capabilities": [
+      "text_description",
+      "image_input",
+      "shot_planning",
+      "source_image_generation",
+      "video_animation"
+    ],
+    "preflight_status": "pending",
+    "max_concurrency": 1,
+    "queue_state": "idle",
+    "zdr_requires_upload_url": null,
+    "upload_url_available": null,
+    "last_blocker": null,
+    "last_error": null,
+    "retry_after": null,
+    "resume_cursor": "shot-001",
+    "requests": []
+  },
+  "continuation_workflow": {
+    "workflow_command": "/imagine-video",
+    "observed_capabilities": [
+      "image_input",
+      "text_description",
+      "source_image_generation",
+      "video_animation"
+    ],
+    "requests": []
+  },
+  "timeline": {
+    "planned_duration_seconds": 4.5,
+    "audio_mix_path": "audio/mix/final.wav",
+    "subtitle_path": "subtitles/final.srt"
+  },
+  "shots": [
+    {
+      "id": "shot-001",
+      "sequence_id": "sequence-001",
+      "story_beat": "一个镜头只表达一个叙事节拍",
+      "character_ids": [
+        "character-01"
+      ],
+      "location_id": "location-01",
+      "consumes": [
+        {
+          "reference_id": "ref-style-master",
+          "version": 1,
+          "sha256": null,
+          "role": "style",
+          "required": true
+        },
+        {
+          "reference_id": "ref-character-01",
+          "version": 1,
+          "sha256": null,
+          "role": "identity",
+          "required": true
+        },
+        {
+          "reference_id": "ref-location-01",
+          "version": 1,
+          "sha256": null,
+          "role": "scene_root",
+          "required": true
+        }
+      ],
+      "generation": {
+        "duration_seconds": 6,
+        "resolution_name": "480p",
+        "first_frame_prompt": "静态主体、姿势、背景、构图与光线",
+        "motion_prompt": "一个主要动作和一个运镜。",
+        "status": "pending",
+        "request_fingerprint": null,
+        "attempts": 0,
+        "last_error": null
+      },
+      "edit": {
+        "source_in_seconds": 0.0,
+        "source_out_seconds": 4.5,
+        "playback_rate": 1.0,
+        "timeline_start_seconds": 0.0,
+        "timeline_end_seconds": 4.5,
+        "timeline_duration_seconds": 4.5,
+        "transition_in": {
+          "type": "cut",
+          "overlap_seconds": 0.0
+        }
+      },
+      "audio": {
+        "pre_roll_seconds": 0.0,
+        "post_roll_seconds": 0.0,
+        "narration_cue_ids": [
+          "voice-001"
+        ],
+        "dialogue_cue_ids": [],
+        "sfx_cue_ids": [],
+        "music_cue_ids": []
+      },
+      "chain": {
+        "chain_id": "chain-001",
+        "chain_index": 1,
+        "mode": "reset",
+        "predecessor_id": null,
+        "source_end_frame": null,
+        "reset_after_this_shot": false
+      },
+      "artifacts": {
+        "first_frame": null,
+        "first_frame_sha256": null,
+        "real_clip": null,
+        "real_clip_sha256": null,
+        "generation_receipt": null,
+        "generation_receipt_sha256": null,
+        "tail_frame": null,
+        "tail_frame_sha256": null,
+        "tail_extraction_manifest": null,
+        "tail_extraction_manifest_sha256": null,
+        "first_frame_receipt": null,
+        "first_frame_receipt_sha256": null,
+        "animatic_clip": null,
+        "animatic_clip_sha256": null,
+        "edited_clip": null,
+        "edited_clip_sha256": null
+      },
+      "lineage": {
+        "parent_artifacts": [],
+        "root_reference_ids": [
+          "ref-style-master",
+          "ref-character-01",
+          "ref-location-01"
+        ],
+        "is_native_continuation": false,
+        "continuity_method": "scene_root_reset"
+      },
+      "status": {
+        "first_frame": "pending",
+        "real_clip": "pending",
+        "tail_frame": "not_started",
+        "animatic": "not_started",
+        "final_real": "not_ready"
+      },
+      "qa": {
+        "mechanical": {
+          "status": "pending",
+          "checks": {}
+        },
+        "human_visual": {
+          "status": "pending",
+          "checks": {}
+        },
+        "human_audio": {
+          "status": "pending",
+          "checks": {}
+        }
+      }
+    }
+  ],
+  "final": {
+    "real_video_path": "final/video.mp4",
+    "audio_mix_path": "audio/mix/final.wav",
+    "audio_mix_sha256": null,
+    "audio_render_manifest_path": "audio/mix/render-manifest.json",
+    "audio_render_manifest_sha256": null,
+    "render_manifest_path": "final/render-manifest.json",
+    "render_manifest_sha256": null,
+    "mechanical_qa_report_path": "qa/final-mechanical.json",
+    "mechanical_qa_report_sha256": null,
+    "human_qa_report_path": "qa/final-human.json",
+    "human_qa_report_sha256": null,
+    "animatic_path": "final/animatic.mp4",
+    "has_video_stream": false,
+    "has_audio_stream": false,
+    "audio_metrics": {
+      "integrated_lufs": null,
+      "true_peak_db": null
+    },
+    "mechanical_qa_status": "pending",
+    "human_visual_qa_status": "pending",
+    "human_audio_qa_status": "pending"
+  }
+}

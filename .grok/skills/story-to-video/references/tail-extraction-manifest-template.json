@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "extractor": "extract_tail.py",
+  "shot_id": "shot-001",
+  "source_clip": {
+    "path": "clips/shot-001.mp4",
+    "sha256": null
+  },
+  "timestamp_seconds": 1.458333,
+  "tail_frame": {
+    "path": "chains/chain-001/tail-shot-001.png",
+    "sha256": null,
+    "pixel_sha256": null,
+    "width": null,
+    "height": null
+  },
+  "created_at": null
+}

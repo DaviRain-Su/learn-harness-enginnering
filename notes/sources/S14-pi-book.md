@@ -1,10 +1,11 @@
 # S14 · pi-book：Agent 运行时设计决策
 
 - **链接**：https://zhanghandong.github.io/pi-book/（开篇 https://zhanghandong.github.io/pi-book/ch01-prologue.html）
-- **对象**：pi（`@mariozechner/pi-*`）— **agent 运行时**，不是 LLM 调用库
+- **对象**：pi（`@mariozechner/pi-*` / earendil-works pi-mono）— **agent 运行时**，不是 LLM 调用库
 - **类型**：设计决策书（每章一个「为什么」+ 取舍）
 - **层**：L2 运行时内层（Inner Harness / Agent Loop）
 - **摘要日期**：2026-07-25
+- **交互导览（本仓）**：[site/pi/](../../site/pi/) — 逐步打开源码路径、第一课 loop；本地 `cd site && python3 -m http.server 8765` → http://127.0.0.1:8765/pi/
 
 ## 一句话
 

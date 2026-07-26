@@ -140,6 +140,8 @@ Weng 文中的演进（越往下越「元」）：
 - **生产级 coding agent 一生**（S15/S16）：loop → 工具 → 沙箱 → TUI → MCP；Wiki 易读，书带 file:line。  
 - **Harness vs Loop 分工**（S17）：Harness = 环境与约束；Loop = 迭代节奏与完成判定；Stacking Loops 四层模型。  
 - **Managed Agents 解耦**（S18）：Brain/Hands/Interface 三层；企业成熟度 Solo→Team→Org；结构进结构出。
+- **失败必须回写 Harness**（本仓 Story-to-video 实验）：无声、风格漂移和错误衔接不是“模型没发挥好”，而是 DoD、Reference、执行能力、QA 与状态链路同时缺失；修复应升级结构而非堆 Prompt。
+- **Hash 一致性 ≠ 来源证明**（同一实验）：artifact hash 只能发现意外漂移；生成来源要有 request/receipt，派生产物要可重放（tail 像素、audio PCM），语义质量仍需绑定产物的 Human QA。若执行者可改审批文件，还需外部只读或签名信任边界。
 
 ## 待展开的 concept 笔记
 

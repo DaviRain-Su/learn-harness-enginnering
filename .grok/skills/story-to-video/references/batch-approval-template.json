@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "status": "pending",
+  "production_plan_fingerprint": null,
+  "dependencies": {
+    "storyboard": {
+      "path": "qa/storyboard-approval.json",
+      "version": 1,
+      "sha256": null
+    },
+    "capability": {
+      "path": "qa/video-api-preflight.json",
+      "version": 1,
+      "sha256": null
+    },
+    "pilot": {
+      "path": "qa/pilot-report.json",
+      "version": 1,
+      "sha256": null
+    }
+  },
+  "approved_by": null,
+  "approved_at": null
+}

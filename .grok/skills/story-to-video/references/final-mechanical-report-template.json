@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "status": "pending",
+  "final_video": {
+    "path": "final/video.mp4",
+    "sha256": null
+  },
+  "checks": {
+    "full_decode": "pending",
+    "resolution": "pending",
+    "frame_rate_timebase": "pending",
+    "duration": "pending",
+    "video_stream": "pending",
+    "audio_stream": "pending",
+    "non_silent_audio": "pending",
+    "sample_rate_channels": "pending",
+    "loudness_true_peak": "pending",
+    "av_duration_sync": "pending",
+    "black_and_freeze_scan": "pending",
+    "render_manifest_lineage": "pending"
+  },
+  "measurements": {
+    "duration_seconds": null,
+    "width": null,
+    "height": null,
+    "frame_rate": null,
+    "sample_rate_hz": null,
+    "channels": null,
+    "integrated_lufs": null,
+    "true_peak_db": null,
+    "av_duration_delta_seconds": null
+  },
+  "checked_by": null,
+  "checked_at": null
+}

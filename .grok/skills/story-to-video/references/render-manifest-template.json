@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "renderer": "render_timeline.py",
+  "project_slug": "example-story",
+  "frame_rate": 24,
+  "resolution": {
+    "width": 854,
+    "height": 480
+  },
+  "transition_support": "cut_only",
+  "shots": [
+    {
+      "shot_id": "shot-001",
+      "real_clip": {
+        "path": "clips/shot-001.mp4",
+        "sha256": null
+      },
+      "edit": {
+        "source_in_seconds": 0.0,
+        "source_out_seconds": 4.5,
+        "timeline_start_seconds": 0.0,
+        "timeline_end_seconds": 4.5
+      },
+      "edited_clip": {
+        "path": "edited/shot-001.mp4",
+        "sha256": null
+      }
+    }
+  ],
+  "audio_mix": {
+    "path": "audio/mix/final.wav",
+    "sha256": null,
+    "audio_render_manifest": {
+      "path": "audio/mix/render-manifest.json",
+      "sha256": null
+    },
+    "cue_inputs": [
+      {
+        "cue_id": "voice-001",
+        "type": "narration",
+        "version": 1,
+        "path": "audio/voice/voice-001.wav",
+        "sha256": null
+      }
+    ],
+    "voice_selection": {
+      "required": true,
+      "provider": null,
+      "voice": null,
+      "approved_sample": {
+        "path": "audio/voice-samples/sample-01.wav",
+        "sha256": null
+      }
+    }
+  },
+  "output": {
+    "path": "final/video.mp4",
+    "sha256": null
+  },
+  "created_at": null
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "audio_required": true,
+  "language": "zh-CN",
+  "voice": {
+    "required": true,
+    "direction": "由用户描述，例如克制青年男声",
+    "performance_style": "待定义",
+    "preview_provider": {
+      "provider": "macos_say",
+      "voice": null,
+      "rate": 175,
+      "status": "not_sampled"
+    },
+    "production_provider": {
+      "provider": null,
+      "voice": null,
+      "status": "not_configured"
+    },
+    "sample_approval": {
+      "status": "pending",
+      "samples": [
+        {
+          "path": "audio/voice-samples/sample-01.wav",
+          "sha256": null,
+          "provider": null,
+          "voice": null,
+          "stage": "preview"
+        }
+      ],
+      "approved_sample": {
+        "path": null,
+        "sha256": null
+      },
+      "approved_voice": null,
+      "approved_provider": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  "music": {
+    "direction": "待定义",
+    "provider": null,
+    "license_status": "unknown"
+  },
+  "sfx": {
+    "direction": "待定义",
+    "provider": null,
+    "license_status": "unknown"
+  },
+  "mix_target": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "target_lufs": -16.0,
+    "true_peak_db": -1.5,
+    "av_duration_tolerance_seconds": 0.1
+  },
+  "cues": [
+    {
+      "id": "voice-001",
+      "type": "narration",
+      "text": "示例旁白",
+      "speaker": "narrator",
+      "timeline_start_seconds": 0.4,
+      "timeline_end_seconds": 3.2,
+      "gain_db": 0.0,
+      "asset": null,
+      "version": 1,
+      "sha256": null,
+      "status": "pending"
+    }
+  ],
+  "approval": {
+    "status": "pending",
+    "artifact_version": 1,
+    "approved_by": null,
+    "approved_at": null
+  }
+}

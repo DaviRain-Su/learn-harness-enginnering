@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "status": "pending",
+  "pilot_shot_ids": [
+    "shot-001",
+    "shot-002",
+    "shot-003"
+  ],
+  "shots": [
+    {
+      "shot_id": "shot-001",
+      "generation_receipt": {
+        "path": "qa/generation/shot-001.json",
+        "sha256": null
+      },
+      "first_frame_receipt": null,
+      "real_clip": {
+        "path": "clips/shot-001.mp4",
+        "sha256": null
+      },
+      "first_frame": {
+        "path": "frames/shot-001.jpg",
+        "sha256": null
+      },
+      "tail_frame": {
+        "path": "chains/chain-001/tail-shot-001.png",
+        "sha256": null
+      },
+      "tail_extraction_manifest": {
+        "path": "chains/chain-001/tail-shot-001.manifest.json",
+        "sha256": null
+      },
+      "mechanical_qa_status": "pending",
+      "human_visual_qa_status": "pending"
+    },
+    {
+      "shot_id": "shot-002",
+      "generation_receipt": {
+        "path": "qa/generation/shot-002.json",
+        "sha256": null
+      },
+      "first_frame_receipt": {
+        "path": "qa/image-edit/shot-002.json",
+        "sha256": null
+      },
+      "real_clip": {
+        "path": "clips/shot-002.mp4",
+        "sha256": null
+      },
+      "first_frame": {
+        "path": "frames/shot-002.jpg",
+        "sha256": null
+      },
+      "tail_frame": {
+        "path": "chains/chain-001/tail-shot-002.png",
+        "sha256": null
+      },
+      "tail_extraction_manifest": {
+        "path": "chains/chain-001/tail-shot-002.manifest.json",
+        "sha256": null
+      },
+      "mechanical_qa_status": "pending",
+      "human_visual_qa_status": "pending"
+    },
+    {
+      "shot_id": "shot-003",
+      "generation_receipt": {
+        "path": "qa/generation/shot-003.json",
+        "sha256": null
+      },
+      "first_frame_receipt": {
+        "path": "qa/image-edit/shot-003.json",
+        "sha256": null
+      },
+      "real_clip": {
+        "path": "clips/shot-003.mp4",
+        "sha256": null
+      },
+      "first_frame": {
+        "path": "frames/shot-003.jpg",
+        "sha256": null
+      },
+      "tail_frame": {
+        "path": "chains/chain-001/tail-shot-003.png",
+        "sha256": null
+      },
+      "tail_extraction_manifest": {
+        "path": "chains/chain-001/tail-shot-003.manifest.json",
+        "sha256": null
+      },
+      "mechanical_qa_status": "pending",
+      "human_visual_qa_status": "pending"
+    }
+  ],
+  "transitions": [
+    {
+      "from_shot_id": "shot-001",
+      "to_shot_id": "shot-002",
+      "source_tail_frame": {
+        "path": "chains/chain-001/tail-shot-001.png",
+        "sha256": null
+      },
+      "next_first_frame": {
+        "path": "frames/shot-002.jpg",
+        "sha256": null
+      },
+      "continuation_receipt": {
+        "path": "qa/image-edit/shot-002.json",
+        "sha256": null
+      },
+      "identity_continuity": "pending",
+      "style_continuity": "pending",
+      "scene_geometry_continuity": "pending",
+      "screen_direction_continuity": "pending",
+      "prop_ownership_continuity": "pending",
+      "action_continuity": "pending",
+      "audio_rhythm": "pending",
+      "status": "pending"
+    },
+    {
+      "from_shot_id": "shot-002",
+      "to_shot_id": "shot-003",
+      "source_tail_frame": {
+        "path": "chains/chain-001/tail-shot-002.png",
+        "sha256": null
+      },
+      "next_first_frame": {
+        "path": "frames/shot-003.jpg",
+        "sha256": null
+      },
+      "continuation_receipt": {
+        "path": "qa/image-edit/shot-003.json",
+        "sha256": null
+      },
+      "identity_continuity": "pending",
+      "style_continuity": "pending",
+      "scene_geometry_continuity": "pending",
+      "screen_direction_continuity": "pending",
+      "prop_ownership_continuity": "pending",
+      "action_continuity": "pending",
+      "audio_rhythm": "pending",
+      "status": "pending"
+    }
+  ],
+  "approved_by": null,
+  "approved_at": null
+}

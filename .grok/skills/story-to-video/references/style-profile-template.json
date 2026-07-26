@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "style-example-v1",
+  "version": 1,
+  "user_direction": "由作者或用户自由描述的视觉风格",
+  "style_family": "user_defined",
+  "render_medium": "to_be_selected",
+  "positive_style_prompt": "具体描述媒介、人物渲染、材质、色彩、灯光、镜头与特效强度",
+  "forbidden_drift": [
+    "未经批准改变视觉媒介",
+    "随机改变角色年龄或人物比例",
+    "同场景背景几何漂移",
+    "与主风格冲突的真人感或二维感"
+  ],
+  "palette": {
+    "base": [],
+    "accent": []
+  },
+  "lighting_rules": [],
+  "camera_language": {
+    "lens_bias": [],
+    "movement": "待定义",
+    "shake": "待定义"
+  },
+  "style_catalog_examples": [
+    "3d_guoman",
+    "live_action_cinematic",
+    "2d_animation",
+    "ink_painting",
+    "stop_motion",
+    "user_defined"
+  ],
+  "master_style_frame": {
+    "path": "reference-pack/style/master-style-frame.jpg",
+    "version": 1,
+    "sha256": null,
+    "approval_status": "pending"
+  },
+  "lock": {
+    "status": "pending",
+    "locked_at": null,
+    "style_change_requires_new_version": true,
+    "invalidates_downstream_gates": [
+      "reference_pack",
+      "storyboard",
+      "pilot",
+      "batch",
+      "final"
+    ]
+  }
+}

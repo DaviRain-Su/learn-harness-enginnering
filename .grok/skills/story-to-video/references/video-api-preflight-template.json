@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "status": "pending",
+  "workflow_command": "/imagine-video",
+  "observed_capabilities": [
+    "text_description",
+    "image_input",
+    "shot_planning",
+    "source_image_generation",
+    "video_animation"
+  ],
+  "max_concurrency": 1,
+  "test_request": {
+    "request_fingerprint": null,
+    "shot_id": "shot-001",
+    "input_frame": {
+      "path": "frames/shot-001.jpg",
+      "sha256": null
+    },
+    "duration": 6,
+    "resolution_name": "480p",
+    "status": "pending",
+    "output_clip": {
+      "path": "clips/shot-001.mp4",
+      "sha256": null
+    }
+  },
+  "zdr_requires_upload_url": null,
+  "upload_url_available": null,
+  "checked_by": null,
+  "checked_at": null
+}

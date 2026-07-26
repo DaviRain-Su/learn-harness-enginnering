@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>学 Pi · Harness Lab</title>
+    <script>
+      (function () {
+        try {
+          // Prefer main lab theme so / and /pi/ stay in sync
+          var t =
+            localStorage.getItem("he-lab-theme-v1") ||
+            localStorage.getItem("pi-learn-theme-v1");
+          if (t === "dark" || t === "light") {
+            document.documentElement.setAttribute("data-theme", t);
+          } else {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="rail" id="rail">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true" title="load path"></div>
+          <div>
+            <div class="brand-name">学 Pi</div>
+            <div class="brand-sub">Harness Lab · 导览</div>
+          </div>
+        </div>
+
+        <a class="back-link" href="../">← 返回主站</a>
+
+        <nav class="nav" id="main-nav" aria-label="主导航"></nav>
+
+        <div class="rail-foot">
+          <div class="progress-mini">
+            <div class="progress-mini-label">
+              <span>导览进度</span>
+              <span id="path-progress-text">0%</span>
+            </div>
+            <div class="bar"><i id="path-progress-bar"></i></div>
+          </div>
+          <p class="hint">
+            功能模块见侧栏 · <kbd>1</kbd>–<kbd>5</kbd> 顶栏 ·
+            <kbd>j</kbd>/<kbd>k</kbd> 文件步骤 · <kbd>t</kbd> 主题
+          </p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="top">
+          <button type="button" class="menu-btn" id="menu-btn" aria-label="菜单">☰</button>
+          <div class="crumb" id="crumb">概览</div>
+          <div class="top-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换主题">
+              <span class="icon" id="theme-icon">☀</span>
+              <span class="label" id="theme-label">浅色</span>
+            </button>
+          </div>
+        </header>
+        <div class="stage" id="stage"></div>
+      </main>
+    </div>
+
+    <script src="assets/content.js"></script>
+    <script src="assets/tutorials.js"></script>
+    <script src="assets/codebook.js"></script>
+    <script src="assets/drills.js"></script>
+    <script src="assets/diagrams.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
